@@ -1,0 +1,20 @@
+[
+    {
+      "slug": "que-es-seo",
+      "title": "Qué es el SEO y por qué importa en Next.js",
+      "description": "Aprende los fundamentos del SEO y cómo Next.js ayuda a posicionar tu web.",
+      "date": "2026-11-20"
+    },
+    {
+      "slug": "optimizar-imagenes",
+      "title": "Cómo optimizar imágenes con next/image",
+      "description": "Reduce el peso de tus imágenes y mejora la velocidad de carga con WebP.",
+      "date": "2026-11-25"
+    },
+    {
+      "slug": "sitemap-dinamico",
+      "title": "Sitemap dinámico en Next.js paso a paso",
+      "description": "Genera un sitemap.xml automático para que Google indexe todas tus páginas.",
+      "date": "2026-11-30"
+    }
+  ]

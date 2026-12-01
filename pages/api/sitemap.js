@@ -1,6 +1,6 @@
 import posts from "../../data/posts.json";
 
-const BASE_URL = "https://mi-sitio.com";
+const BASE_URL = "https://mi-proyecto-seo-sigma.vercel.app";
 
 export default async function handler(req, res) {
   const staticUrls = ["/", "/blog", "/contacto"];

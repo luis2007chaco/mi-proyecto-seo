@@ -1,6 +1,6 @@
 import Head from "next/head";
 
-const SITE_URL = "https://mi-sitio.com";
+const SITE_URL = "https://mi-proyecto-seo-sigma.vercel.app";
 
 export default function SEO({ title, description, path = "/", image = "/images/seo-image.png" }) {
   const url = `${SITE_URL}${path}`;
